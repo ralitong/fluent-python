@@ -1,0 +1,6 @@
+[project]
+name = "fluent-python"
+version = "0.1.0"
+description = "Code examples from Fluent Python"
+requires-python = ">=3.14"
+dependencies = []

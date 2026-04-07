@@ -1,0 +1,7 @@
+[tools]
+python = "latest"
+uv = "latest"
+
+[tasks.python]
+description = "Run a Python script with uv"
+run = "uv run $@"
